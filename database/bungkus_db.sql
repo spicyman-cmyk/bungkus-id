@@ -125,9 +125,9 @@ GO
 -- SEED DATA (AKUN DEMO; GANTI EMAIL DAN PASSWORD SEBELUM DIGUNAKAN)
 -- =========================================================================
 INSERT INTO Users (nama, email, password, role, status) VALUES
-('Admin Bungkus', 'admin@example.com', 'REPLACE_WITH_A_UNIQUE_PASSWORD', 'admin', 'Aktif'),
-('Kasir Utama', 'cashier@example.com', 'REPLACE_WITH_A_UNIQUE_PASSWORD', 'kasir', 'Aktif'),
-('Pembeli Demo', 'buyer@example.com', 'REPLACE_WITH_A_UNIQUE_PASSWORD', 'pembeli', 'Aktif');
+('Admin Bungkus', 'admin@gmail.com', '12345678', 'admin', 'Aktif'),
+('Kasir Utama', 'kasir@gmail.com', '12345678', 'kasir', 'Aktif'),
+('Pembeli Demo', 'alifraka@gmail.com', '12345678', 'pembeli', 'Aktif');
 
 INSERT INTO Products (kode, nama, kategori, sub_kategori, ukuran, harga, stok, is_nego, min_nego, condition_score, deskripsi, catatan_cacat, image1, image2, image3) VALUES
 ('BKS-JK01', 'Vintage Workwear Canvas Jacket', 'Jaket & Outerwear', 'Work Jacket', 'L', 285000, 1, 1, 230000, 94,
